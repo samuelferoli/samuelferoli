@@ -22,7 +22,7 @@ I enjoy turning messy data into datasets people can trust, and I'm specializing 
 ## Experience
 
 **Systems & Data Development** — Rio de Janeiro State Government · *Jul 2026 – present*
-<br/>Development and maintenance of internal applications (Python, Django, PostgreSQL, Docker), data integration and standardization, and code review.
+<br/>Development and maintenance of internal applications across different stacks (such as Python/Django and TypeScript/Node.js), data integration and standardization, and code review.
 
 **IT & Data Support** — Rio de Janeiro State Government · *Apr 2026 – Jul 2026*
 <br/>Cleaned and standardized inconsistent operational datasets (incident records and institutional workflows, thousands of rows) with Python, Pandas and regular expressions, replacing manual spreadsheet work.
@@ -65,6 +65,8 @@ I enjoy turning messy data into datasets people can trust, and I'm specializing 
 **Engineering**
 <br/>
 <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
