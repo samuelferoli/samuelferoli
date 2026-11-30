@@ -25,7 +25,7 @@ I enjoy turning messy data into datasets people can trust, and I'm specializing 
 <br/>Development and maintenance of internal applications (Python, Django, PostgreSQL, Docker), data integration and standardization, and code review.
 
 **IT & Data Support** — Rio de Janeiro State Government · *Apr 2026 – Jul 2026*
-<br/>Data organization and support for internal processes.
+<br/>Cleaned and standardized inconsistent operational datasets (incident records and institutional workflows, thousands of rows) with Python, Pandas and regular expressions, replacing manual spreadsheet work.
 
 ## Education
 
@@ -43,7 +43,7 @@ I enjoy turning messy data into datasets people can trust, and I'm specializing 
 | SQL (Intermediate) | HackerRank | Jun 2026 |
 | EF SET English Certificate — C1 | EF | Oct 2025 |
 
-🗓️ Next up: **AWS Certified Cloud Practitioner** (Nov 2026)
+🗓️ Next up: **Microsoft Fabric** certification (Dec 2026)
 
 ## Tech stack
 
@@ -98,12 +98,12 @@ A personal training and wellness app built on a data engineering pipeline. Data 
 ## Currently
 
 - 🔨 Running the platform feasibility checks for **Pacelake**
-- 📖 Preparing for **AWS Cloud Practitioner** and progressing in my postgraduate program
+- 📖 Studying **Microsoft Fabric** and progressing in my postgraduate program
 - ✍️ Writing about data and technology at **BrasaBit**
 
 ---
 
 <p align="center">
-  Open to <b>Data Engineering</b> opportunities · Rio de Janeiro (on-site or hybrid)<br/>
+  Open to <b>Data Engineering</b> opportunities · remote, or on-site/hybrid in Rio de Janeiro<br/>
   <a href="https://www.linkedin.com/in/samuel-fernandes-de">Let's connect on LinkedIn</a>
 </p>
