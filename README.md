@@ -40,7 +40,7 @@ I enjoy turning messy data into datasets people can trust, and I'm specializing 
 | AWS Certified AI Practitioner (AIF-C01) | Amazon Web Services | Sep 2026 |
 | Databricks Fundamentals Accreditation | Databricks Academy | Sep 2026 |
 | Data Engineer Associate | DataCamp | Jul 2026 |
-| SQL (Intermediate) | HackerRank | Jun 2026 |
+| SQL (Advanced) | HackerRank | Dec 2026 |
 | EF SET English Certificate — C1 | EF | Oct 2025 |
 
 🗓️ Next up: **Microsoft Fabric** certification (Dec 2026)
